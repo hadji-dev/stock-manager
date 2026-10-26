@@ -1,0 +1,36 @@
+{
+  "name": "agglo-stock",
+  "productName": "AggloStock",
+  "version": "1.0.0",
+  "description": "Gestion de stock pour une usine de fabrication d'agglos",
+  "main": "main.js",
+  "author": "Mohamed Amine Hadji",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "test": "node test/store.test.js"
+  },
+  "build": {
+    "appId": "com.agglostock.app",
+    "productName": "AggloStock",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "renderer/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "icon": "assets/icon.png"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "^26.18.0"
+  }
+}

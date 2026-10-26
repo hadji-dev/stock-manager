@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+out/
+build/
+release/
+
+# logs
+*.log
+npm-debug.log*
+
+# environment / secrets
+.env
+.env.*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal documents (internship report, journal...)
+*.docx
+*.pdf
+*.pptx
